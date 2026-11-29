@@ -1,0 +1,3 @@
+Local experimental additions: GPL-3.0-or-later.
+The unmodified portions of nd.js retain their upstream and bundled third-party licenses.
+Not affiliated with or supported by FlyByWire or Microsoft.

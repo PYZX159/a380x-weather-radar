@@ -1,0 +1,34 @@
+{
+  "content": [
+    {
+      "path": "html_ui/Pages/VCockpit/Instruments/A380X/ND/EasonWx/LICENSE-FlyByWire.txt",
+      "size": 35149,
+      "date": 134404007833755929
+    },
+    {
+      "path": "html_ui/Pages/VCockpit/Instruments/A380X/ND/EasonWx/LICENSE-PROBE.txt",
+      "size": 200,
+      "date": 134404007833755929
+    },
+    {
+      "path": "html_ui/Pages/VCockpit/Instruments/A380X/ND/EasonWx/start.js",
+      "size": 622,
+      "date": 134404007833745921
+    },
+    {
+      "path": "html_ui/Pages/VCockpit/Instruments/A380X/ND/EasonWx/weather-only.js",
+      "size": 3156501,
+      "date": 134404007833735921
+    },
+    {
+      "path": "html_ui/Pages/VCockpit/Instruments/A380X/ND/EasonWx/wx.js",
+      "size": 8739,
+      "date": 134404007833725922
+    },
+    {
+      "path": "html_ui/Pages/VCockpit/Instruments/A380X/ND/nd.html",
+      "size": 660,
+      "date": 134404007833745921
+    }
+  ]
+}
